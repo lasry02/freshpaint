@@ -1,0 +1,5395 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "qIRTh",
+      "x": 0,
+      "y": 0,
+      "name": "Fresh Start Paint Co",
+      "width": 1440,
+      "fill": "#F5F3EF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "1ubAw",
+          "name": "Header",
+          "width": "fill_container",
+          "fill": "#1a1a1a",
+          "padding": [
+            20,
+            56
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Bktu2",
+              "name": "logoWrap",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "otCqU",
+                  "name": "logoMark",
+                  "width": 32,
+                  "height": 32,
+                  "fill": "#C05A3C"
+                },
+                {
+                  "type": "text",
+                  "id": "HYBIx",
+                  "name": "logoText",
+                  "fill": "#F5F3EF",
+                  "content": "FRESH START",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "d75qB",
+                  "name": "logoSub",
+                  "fill": "#888888",
+                  "content": "PAINT CO.",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 18,
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "G5NPQ",
+              "name": "nav",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "llnBi",
+                  "name": "nav1",
+                  "fill": "#F5F3EF",
+                  "content": "SERVICES",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "BGbvV",
+                  "name": "nav2",
+                  "fill": "#888888",
+                  "content": "ABOUT",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "oYp2e",
+                  "name": "nav3",
+                  "fill": "#888888",
+                  "content": "PORTFOLIO",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "fEU6w",
+                  "name": "nav4",
+                  "fill": "#888888",
+                  "content": "CONTACT",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "Mh5NU",
+                  "name": "ctaBtn",
+                  "fill": "#C05A3C",
+                  "padding": [
+                    12,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LtNXX",
+                      "name": "ctaText",
+                      "fill": "#F5F3EF",
+                      "content": "GET A QUOTE",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LviTz",
+          "name": "Hero",
+          "width": "fill_container",
+          "height": 700,
+          "fill": "#1a1a1a",
+          "children": [
+            {
+              "type": "frame",
+              "id": "VC3Kg",
+              "name": "Hero Text",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 32,
+              "padding": [
+                80,
+                56
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qNxqC",
+                  "name": "heroBadge",
+                  "fill": "#2a2a2a",
+                  "padding": [
+                    6,
+                    14
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xTlOp",
+                      "name": "heroBadgeText",
+                      "fill": "#C05A3C",
+                      "content": "LUXURY RESIDENTIAL & COMMERCIAL PAINTERS",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "4TC0p",
+                  "name": "heroTitle",
+                  "fill": "#F5F3EF",
+                  "content": "Your Space\nDeserves A\nFresh Start.",
+                  "lineHeight": 1.05,
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 72,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "Z7EHD",
+                  "name": "heroSub",
+                  "fill": "#888888",
+                  "content": "Premium painting services that transform homes and\nbusinesses with meticulous craftsmanship and an\nunwavering attention to detail.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "Inter",
+                  "fontSize": 17
+                },
+                {
+                  "type": "frame",
+                  "id": "fbdRr",
+                  "name": "heroCtas",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XfHQh",
+                      "name": "heroPrimary",
+                      "fill": "#C05A3C",
+                      "gap": 10,
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rfPsE",
+                          "name": "heroPrimaryText",
+                          "fill": "#F5F3EF",
+                          "content": "SCHEDULE ESTIMATE",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MXwCU",
+                      "name": "heroSecondary",
+                      "fill": "#00000000",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#555555"
+                      },
+                      "gap": 10,
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "voY0g",
+                          "name": "heroSecondaryText",
+                          "fill": "#F5F3EF",
+                          "content": "VIEW PORTFOLIO",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FlrMQ",
+              "name": "Hero Image",
+              "metadata": {
+                "type": "unsplash",
+                "username": "spacejoy",
+                "link": "https://unsplash.com/@spacejoy",
+                "author": "Spacejoy"
+              },
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1616137148650-4aa14651e02b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MTk2NDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "1dHnw",
+          "name": "Services",
+          "width": "fill_container",
+          "fill": "#F5F3EF",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            80,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "IEDuB",
+              "name": "svcHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "TELqX",
+                  "name": "svcLabel",
+                  "fill": "#C05A3C",
+                  "content": "WHAT WE DO",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "aeN61",
+                  "name": "svcTitle",
+                  "fill": "#1a1a1a",
+                  "content": "Our Services",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 48,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "Gkumh",
+                  "name": "svcSub",
+                  "fill": "#555555",
+                  "content": "From single rooms to entire commercial buildings, we deliver flawless results every time.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sw4Dg",
+              "name": "Services Grid",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "4GC3q",
+                  "name": "Interior Painting",
+                  "width": "fill_container",
+                  "fill": "#E8E4DC",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "znZOX",
+                      "name": "card1Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "pbswisstools",
+                        "link": "https://unsplash.com/@pbswisstools",
+                        "author": "PB Swiss Tools"
+                      },
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1753943803304-8cf8b01bde9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MTk2NTh8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "2bHdP",
+                      "name": "card1Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DyooS",
+                          "name": "card1Title",
+                          "fill": "#1a1a1a",
+                          "content": "Interior Painting",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iMsKv",
+                          "name": "card1Desc",
+                          "fill": "#555555",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Walls, ceilings, trim, and cabinetry — every surface finished with precision and care.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Mp3hy",
+                  "name": "Exterior Painting",
+                  "width": "fill_container",
+                  "fill": "#E8E4DC",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "1xLd3",
+                      "name": "card2Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "leo_oliver88",
+                        "link": "https://unsplash.com/@leo_oliver88",
+                        "author": "Leonardo Oliveira"
+                      },
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1564862291551-9f32e9d48fa7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MTk2NjF8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "3aw6Z",
+                      "name": "card2Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ibNXE",
+                          "name": "card2Title",
+                          "fill": "#1a1a1a",
+                          "content": "Exterior Painting",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qj86Z",
+                          "name": "card2Desc",
+                          "fill": "#555555",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Weather-resistant coatings applied with expert preparation for lasting curb appeal.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lExp0",
+                  "name": "Commercial",
+                  "width": "fill_container",
+                  "fill": "#E8E4DC",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "41iFV",
+                      "name": "card3Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "fertroulik",
+                        "link": "https://unsplash.com/@fertroulik",
+                        "author": "Fer Troulik"
+                      },
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1771918050103-57b5de00d960?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MTk2Njd8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nluEu",
+                      "name": "card3Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "2VZGd",
+                          "name": "card3Title",
+                          "fill": "#1a1a1a",
+                          "content": "Commercial",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Zvlff",
+                          "name": "card3Desc",
+                          "fill": "#555555",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Offices, retail spaces, and commercial properties painted to elevate your brand environment.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eAk6G",
+                  "name": "Color Consult",
+                  "width": "fill_container",
+                  "fill": "#E8E4DC",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "klAUs",
+                      "name": "card4Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "lisaanna195",
+                        "link": "https://unsplash.com/@lisaanna195",
+                        "author": "Lisa Anna"
+                      },
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1721274503578-80116d19ce9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MTk2NzB8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SURqn",
+                      "name": "card4Content",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "EKsy6",
+                          "name": "card4Title",
+                          "fill": "#1a1a1a",
+                          "content": "Color Consultation",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "4JiS4",
+                          "name": "card4Desc",
+                          "fill": "#555555",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Expert guidance on palettes, finishes, and trends to bring your vision to life.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "tIvmQ",
+          "name": "About Section",
+          "width": "fill_container",
+          "height": 600,
+          "fill": "#1a1a1a",
+          "children": [
+            {
+              "type": "frame",
+              "id": "MMA5I",
+              "name": "About Image",
+              "metadata": {
+                "type": "unsplash",
+                "username": "jeetss",
+                "link": "https://unsplash.com/@jeetss",
+                "author": "Jeet Sandhu"
+              },
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1762786907524-2bbe38439878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MTk2ODF8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              }
+            },
+            {
+              "type": "frame",
+              "id": "gH5kx",
+              "name": "About Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 32,
+              "padding": [
+                64,
+                56
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "qzn4D",
+                  "name": "aboutLabel",
+                  "fill": "#C05A3C",
+                  "content": "WHY FRESH START",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "WlV2v",
+                  "name": "aboutTitle",
+                  "fill": "#F5F3EF",
+                  "content": "Craftsmanship\nYou Can Trust",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 44,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "xTE8K",
+                  "name": "aboutDesc",
+                  "fill": "#888888",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "We believe every project deserves the same level of care and precision — whether it's a single accent wall or an entire commercial build-out. Our team of experienced painters brings decades of combined expertise to every brush stroke.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "Inter",
+                  "fontSize": 16
+                },
+                {
+                  "type": "frame",
+                  "id": "InPsa",
+                  "name": "statsRow",
+                  "width": "fill_container",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "8GrfM",
+                      "name": "stat1",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "3eRGs",
+                          "name": "stat1Val",
+                          "fill": "#C05A3C",
+                          "content": "500+",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 36,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NRFXU",
+                          "name": "stat1Label",
+                          "fill": "#888888",
+                          "content": "PROJECTS COMPLETED",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hB6Dj",
+                      "name": "stat2",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CE43d",
+                          "name": "stat2Val",
+                          "fill": "#C05A3C",
+                          "content": "15+",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 36,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cVC1C",
+                          "name": "stat2Label",
+                          "fill": "#888888",
+                          "content": "YEARS EXPERIENCE",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X6T1Q",
+                      "name": "stat3",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "myUz6",
+                          "name": "stat3Val",
+                          "fill": "#C05A3C",
+                          "content": "100%",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 36,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ELGsq",
+                          "name": "stat3Label",
+                          "fill": "#888888",
+                          "content": "SATISFACTION RATE",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "lPoRx",
+          "name": "Process",
+          "width": "fill_container",
+          "fill": "#F5F3EF",
+          "layout": "vertical",
+          "gap": 56,
+          "padding": [
+            80,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "pVHBj",
+              "name": "procHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fTorO",
+                  "name": "procLabel",
+                  "fill": "#C05A3C",
+                  "content": "HOW IT WORKS",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "Tp46k",
+                  "name": "procTitle",
+                  "fill": "#1a1a1a",
+                  "content": "Our Process",
+                  "textAlign": "center",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 48,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "n19pK",
+                  "name": "procSub",
+                  "fill": "#555555",
+                  "content": "A seamless experience from first call to final walkthrough.",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "LZkBp",
+              "name": "stepsRow",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mjyC0",
+                  "name": "step1",
+                  "width": "fill_container",
+                  "fill": "#E8E4DC",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "K6Men",
+                      "name": "step1Num",
+                      "fill": "#C05A3C",
+                      "content": "01",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jnzP4",
+                      "name": "step1Title",
+                      "fill": "#1a1a1a",
+                      "content": "Free Consultation",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TTT3I",
+                      "name": "step1Desc",
+                      "fill": "#555555",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "We visit your space, discuss your vision, and provide a detailed, no-obligation estimate.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tEsZt",
+                  "name": "step2",
+                  "width": "fill_container",
+                  "fill": "#E8E4DC",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "9tCqD",
+                      "name": "step2Num",
+                      "fill": "#C05A3C",
+                      "content": "02",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FbtEo",
+                      "name": "step2Title",
+                      "fill": "#1a1a1a",
+                      "content": "Prep & Protect",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "9btfM",
+                      "name": "step2Desc",
+                      "fill": "#555555",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Thorough surface preparation, masking, and protection of your furnishings and floors.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qyCU2",
+                  "name": "step3",
+                  "width": "fill_container",
+                  "fill": "#E8E4DC",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jRFcF",
+                      "name": "step3Num",
+                      "fill": "#C05A3C",
+                      "content": "03",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RSpM5",
+                      "name": "step3Title",
+                      "fill": "#1a1a1a",
+                      "content": "Expert Application",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wG0kt",
+                      "name": "step3Desc",
+                      "fill": "#555555",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Our skilled painters apply premium paints with precision, ensuring clean lines and even coverage.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cBXX9",
+                  "name": "step4",
+                  "width": "fill_container",
+                  "fill": "#E8E4DC",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M1h71",
+                      "name": "step4Num",
+                      "fill": "#C05A3C",
+                      "content": "04",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XlcBt",
+                      "name": "step4Title",
+                      "fill": "#1a1a1a",
+                      "content": "Final Walkthrough",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "79t6y",
+                      "name": "step4Desc",
+                      "fill": "#555555",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "We clean up completely and walk through every detail together. You only pay when you're thrilled.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dAR1n",
+          "name": "Testimonials",
+          "width": "fill_container",
+          "fill": "#1a1a1a",
+          "layout": "vertical",
+          "gap": 56,
+          "padding": [
+            80,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "cgzYe",
+              "name": "testHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Qyp3f",
+                  "name": "testLabel",
+                  "fill": "#C05A3C",
+                  "content": "TESTIMONIALS",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 11,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "8mWaN",
+                  "name": "testTitle",
+                  "fill": "#F5F3EF",
+                  "content": "What Our Clients Say",
+                  "textAlign": "center",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 48,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nFvZb",
+              "name": "testGrid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HG1Hr",
+                  "name": "t1",
+                  "width": "fill_container",
+                  "fill": "#2a2a2a",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qDHNQ",
+                      "name": "t1Quote",
+                      "fill": "#D1CCC4",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "&quot;Fresh Start transformed our entire home. The attention to detail was extraordinary — every trim line was perfect, every surface flawless. We couldn't be happier.&quot;",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Inter",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WapOQ",
+                      "name": "t1Divider",
+                      "width": 40,
+                      "height": 2,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "d47Kf",
+                      "name": "t1Author",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "eh7Sf",
+                          "name": "t1Name",
+                          "fill": "#F5F3EF",
+                          "content": "Sarah & James Mitchell",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yT8xf",
+                          "name": "t1Role",
+                          "fill": "#888888",
+                          "content": "Homeowners, Westchester",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8j4W6",
+                  "name": "t2",
+                  "width": "fill_container",
+                  "fill": "#2a2a2a",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zKBxq",
+                      "name": "t2Quote",
+                      "fill": "#D1CCC4",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "&quot;We hired Fresh Start for our entire office renovation. Professional, on schedule, and the finish quality speaks for itself. Our clients always comment on the space.&quot;",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Inter",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fydKJ",
+                      "name": "t2Divider",
+                      "width": 40,
+                      "height": 2,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i5Hg5",
+                      "name": "t2Author",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "5eF3Y",
+                          "name": "t2Name",
+                          "fill": "#F5F3EF",
+                          "content": "David Park",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "FoIUZ",
+                          "name": "t2Role",
+                          "fill": "#888888",
+                          "content": "Managing Director, Park & Associates",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "v04gH",
+                  "name": "t3",
+                  "width": "fill_container",
+                  "fill": "#2a2a2a",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MqMVd",
+                      "name": "t3Quote",
+                      "fill": "#D1CCC4",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "&quot;The team went above and beyond. They helped us choose the perfect palette for our Victorian restoration. The results are museum-quality — we're in awe.&quot;",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Inter",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "frame",
+                      "id": "9SeWM",
+                      "name": "t3Divider",
+                      "width": 40,
+                      "height": 2,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Oc8aj",
+                      "name": "t3Author",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HtWNG",
+                          "name": "t3Name",
+                          "fill": "#F5F3EF",
+                          "content": "Margaret O'Brien",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RTn38",
+                          "name": "t3Role",
+                          "fill": "#888888",
+                          "content": "Historic Home Restoration, Greenwich",
+                          "fontFamily": "Inter",
+                          "fontSize": 12
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IAGcp",
+          "name": "CTA Section",
+          "width": "fill_container",
+          "height": 500,
+          "fill": "#E8E4DC",
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "VbF06",
+              "name": "CTA BG",
+              "metadata": {
+                "type": "unsplash",
+                "username": "cellier",
+                "link": "https://unsplash.com/@cellier",
+                "author": "bixing sheng"
+              },
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#C05A3C",
+                    "position": 0
+                  },
+                  {
+                    "color": "#8B3A25",
+                    "position": 1
+                  }
+                ]
+              },
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "plxQl",
+                  "name": "ctaOverlay",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#00000000",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": [
+                    80,
+                    120
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Wlsq3",
+                      "name": "ctaLabel",
+                      "fill": "#F5F3EF",
+                      "content": "READY TO TRANSFORM YOUR SPACE?",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "oPkr9",
+                      "name": "ctaTitle",
+                      "fill": "#FFFFFF",
+                      "content": "Get Your Free Estimate Today",
+                      "textAlign": "center",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 52,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UvMS8",
+                      "name": "ctaDesc",
+                      "fill": "#F5F3EFCC",
+                      "content": "Schedule a complimentary consultation and discover why hundreds of\nhomeowners and businesses trust Fresh Start Painting Co.",
+                      "lineHeight": 1.7,
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 17
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Hs8po",
+                      "name": "ctaBtns",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "aLlJk",
+                          "name": "ctaPrimBtn",
+                          "fill": "#1a1a1a",
+                          "gap": 10,
+                          "padding": [
+                            18,
+                            40
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tnmMg",
+                              "name": "ctaPrimTxt",
+                              "fill": "#F5F3EF",
+                              "content": "SCHEDULE ESTIMATE",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dFUXi",
+                          "name": "ctaSecBtn",
+                          "fill": "#00000000",
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#F5F3EF"
+                          },
+                          "padding": [
+                            18,
+                            40
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KqAhV",
+                              "name": "ctaSecTxt",
+                              "fill": "#F5F3EF",
+                              "content": "CALL (555) 123-4567",
+                              "fontFamily": "Space Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "letterSpacing": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LwRyF",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#1a1a1a",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": 56,
+          "children": [
+            {
+              "type": "frame",
+              "id": "hShqX",
+              "name": "footerTop",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "a3CbN",
+                  "name": "footerBrand",
+                  "width": 320,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xKHnc",
+                      "name": "footerLogoRow",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jDWpR",
+                          "name": "footerLogoMark",
+                          "width": 24,
+                          "height": 24,
+                          "fill": "#C05A3C"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZW4u7",
+                          "name": "footerLogoText",
+                          "fill": "#F5F3EF",
+                          "content": "FRESH START PAINT CO.",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "751tc",
+                      "name": "footerTagline",
+                      "fill": "#888888",
+                      "content": "Luxury residential and commercial painting\nservices. Transforming spaces with precision\nand care since 2009.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZhGfM",
+                  "name": "footerCol1",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ccitv",
+                      "name": "footerCol1Title",
+                      "fill": "#F5F3EF",
+                      "content": "SERVICES",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "BUwzK",
+                      "name": "fc1Link1",
+                      "fill": "#888888",
+                      "content": "Interior Painting",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "8GBQ0",
+                      "name": "fc1Link2",
+                      "fill": "#888888",
+                      "content": "Exterior Painting",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "63c6y",
+                      "name": "fc1Link3",
+                      "fill": "#888888",
+                      "content": "Commercial",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "qGtMT",
+                      "name": "fc1Link4",
+                      "fill": "#888888",
+                      "content": "Color Consultation",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OopUm",
+                  "name": "footerCol2",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hnfB0",
+                      "name": "footerCol2Title",
+                      "fill": "#F5F3EF",
+                      "content": "COMPANY",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "bwFH5",
+                      "name": "fc2Link1",
+                      "fill": "#888888",
+                      "content": "About Us",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "yuw8F",
+                      "name": "fc2Link2",
+                      "fill": "#888888",
+                      "content": "Portfolio",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "gmekf",
+                      "name": "fc2Link3",
+                      "fill": "#888888",
+                      "content": "Careers",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "YzL3D",
+                      "name": "fc2Link4",
+                      "fill": "#888888",
+                      "content": "Contact",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gzmbX",
+                  "name": "footerCol3",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "6mZJh",
+                      "name": "footerCol3Title",
+                      "fill": "#F5F3EF",
+                      "content": "CONTACT",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "qJWrK",
+                      "name": "fc3Link1",
+                      "fill": "#888888",
+                      "content": "(555) 123-4567",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "IPKTg",
+                      "name": "fc3Link2",
+                      "fill": "#888888",
+                      "content": "hello@freshstartpaintco.com",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "rUEYh",
+                      "name": "fc3Link3",
+                      "fill": "#888888",
+                      "content": "123 Main Street",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "YQkkW",
+                      "name": "fc3Link4",
+                      "fill": "#C05A3C",
+                      "content": "@freshstartpaintingco",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DmaDq",
+              "name": "footerDivider",
+              "width": "fill_container",
+              "height": 1,
+              "fill": "#3a3a3a"
+            },
+            {
+              "type": "frame",
+              "id": "XyBik",
+              "name": "footerBottom",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "DFXb5",
+                  "name": "footerCopy",
+                  "fill": "#666666",
+                  "content": "© 2026 Fresh Start Painting Co. All rights reserved.",
+                  "fontFamily": "Inter",
+                  "fontSize": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "9rRMD",
+                  "name": "footerLegal",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hdKUT",
+                      "name": "footerPrivacy",
+                      "fill": "#666666",
+                      "content": "Privacy Policy",
+                      "fontFamily": "Inter",
+                      "fontSize": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "zUY99",
+                      "name": "footerTerms",
+                      "fill": "#666666",
+                      "content": "Terms of Service",
+                      "fontFamily": "Inter",
+                      "fontSize": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "gwxRp",
+                      "name": "footerLicense",
+                      "fill": "#666666",
+                      "content": "Licensed & Insured",
+                      "fontFamily": "Inter",
+                      "fontSize": 12
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "a3UuN",
+      "x": 1640,
+      "y": 0,
+      "name": "Slide 01 — Cover",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#1a1a1a",
+      "children": [
+        {
+          "type": "frame",
+          "id": "y3XGg",
+          "name": "s1Left",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            120,
+            100
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "9I3uV",
+              "name": "s1Badge",
+              "fill": "#2a2a2a",
+              "padding": [
+                10,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "h5uhx",
+                  "name": "s1BadgeText",
+                  "fill": "#C05A3C",
+                  "content": "BRAND STYLE GUIDE — 2026",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 28,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "3hVXG",
+              "name": "s1Title",
+              "fill": "#F5F3EF",
+              "content": "Fresh Start\nPaint Co.",
+              "lineHeight": 1,
+              "fontFamily": "Space Grotesk",
+              "fontSize": 140,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "GynlP",
+              "name": "s1Sub",
+              "fill": "#888888",
+              "content": "Brand Identity & Usage Guidelines",
+              "fontFamily": "Inter",
+              "fontSize": 36
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "punw3",
+          "name": "s1Right",
+          "width": 640,
+          "height": "fill_container",
+          "fill": "#C05A3C",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            80,
+            60
+          ],
+          "justifyContent": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "XFa6F",
+              "name": "s1RightMark",
+              "width": 80,
+              "height": 80,
+              "fill": "#1a1a1a"
+            },
+            {
+              "type": "text",
+              "id": "w54pZ",
+              "name": "s1RightLabel",
+              "fill": "#F5F3EF",
+              "content": "LUXURY RESIDENTIAL\n& COMMERCIAL PAINTERS",
+              "lineHeight": 1.4,
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "kE446",
+      "x": 1640,
+      "y": 1180,
+      "name": "Slide 02 — Brand Story",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#F5F3EF",
+      "children": [
+        {
+          "type": "frame",
+          "id": "FiXYT",
+          "name": "s2Left",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": 100,
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "YFZa7",
+              "name": "s2Label",
+              "fill": "#C05A3C",
+              "content": "01 — BRAND STORY",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "xIig3",
+              "name": "s2Title",
+              "fill": "#1a1a1a",
+              "content": "Built On\nCraftsmanship",
+              "lineHeight": 1.05,
+              "fontFamily": "Space Grotesk",
+              "fontSize": 96,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "kivvZ",
+              "name": "s2Body",
+              "fill": "#555555",
+              "content": "Fresh Start Painting Co. was founded on a\nsimple belief: every space deserves to be\ntransformed with precision, care, and an\nunwavering commitment to quality.",
+              "lineHeight": 1.6,
+              "fontFamily": "Inter",
+              "fontSize": 36
+            },
+            {
+              "type": "frame",
+              "id": "AkSLU",
+              "name": "s2Values",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "N6Jx7",
+                  "name": "s2V1",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YXlNy",
+                      "name": "s2V1Title",
+                      "fill": "#1a1a1a",
+                      "content": "Precision",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QKVdB",
+                      "name": "s2V1Line",
+                      "width": 40,
+                      "height": 3,
+                      "fill": "#C05A3C"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "T6utK",
+                  "name": "s2V2",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fW0Fr",
+                      "name": "s2V2Title",
+                      "fill": "#1a1a1a",
+                      "content": "Trust",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "N4FmO",
+                      "name": "s2V2Line",
+                      "width": 40,
+                      "height": 3,
+                      "fill": "#C05A3C"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GK5Hb",
+                  "name": "s2V3",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NgV4C",
+                      "name": "s2V3Title",
+                      "fill": "#1a1a1a",
+                      "content": "Excellence",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "9mSvb",
+                      "name": "s2V3Line",
+                      "width": 40,
+                      "height": 3,
+                      "fill": "#C05A3C"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ZL9GE",
+          "name": "s2Right",
+          "metadata": {
+            "type": "unsplash",
+            "username": "marsupialpudding",
+            "link": "https://unsplash.com/@marsupialpudding",
+            "author": "Ashe Walker"
+          },
+          "clip": true,
+          "width": 640,
+          "height": "fill_container",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1722730808822-04be91e23737?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MjAyOTV8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          }
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "dcTj6",
+      "x": 1640,
+      "y": 2360,
+      "name": "Slide 03 — Logo Primary",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#F5F3EF",
+      "layout": "vertical",
+      "gap": 60,
+      "padding": [
+        80,
+        100
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "HngRj",
+          "name": "s3Header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "980QW",
+              "name": "s3Label",
+              "fill": "#C05A3C",
+              "content": "02 — LOGO",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "iFVTl",
+              "name": "s3Title",
+              "fill": "#1a1a1a",
+              "content": "Primary Mark",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 48,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Kf229",
+          "name": "s3Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 40,
+          "children": [
+            {
+              "type": "frame",
+              "id": "j64Pb",
+              "name": "s3LogoLight",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#E8E4DC",
+              "layout": "vertical",
+              "gap": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "KozEZ",
+                  "name": "s3LLogo",
+                  "gap": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pABVn",
+                      "name": "s3LMark",
+                      "width": 56,
+                      "height": 56,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xcJqE",
+                      "name": "s3LText",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XLsfh",
+                          "name": "s3LName",
+                          "fill": "#1a1a1a",
+                          "content": "FRESH START",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "cudJD",
+                          "name": "s3LSub",
+                          "fill": "#555555",
+                          "content": "PAINT CO.",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 36,
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "KNDEb",
+                  "name": "s3LLabel",
+                  "fill": "#888888",
+                  "content": "ON LIGHT BACKGROUND",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 28,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "0Pn05",
+              "name": "s3LogoDark",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#1a1a1a",
+              "layout": "vertical",
+              "gap": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "2NHOu",
+                  "name": "s3DLogo",
+                  "gap": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Acd8B",
+                      "name": "s3DMark",
+                      "width": 56,
+                      "height": 56,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0GjwT",
+                      "name": "s3DText",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vaMaj",
+                          "name": "s3DName",
+                          "fill": "#F5F3EF",
+                          "content": "FRESH START",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "2CDcM",
+                          "name": "s3DSub",
+                          "fill": "#888888",
+                          "content": "PAINT CO.",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 36,
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "6MeFI",
+                  "name": "s3DLabel",
+                  "fill": "#666666",
+                  "content": "ON DARK BACKGROUND",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 28,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "FV9iS",
+      "x": 1640,
+      "y": 3540,
+      "name": "Slide 04 — Logo Usage",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#1a1a1a",
+      "layout": "vertical",
+      "gap": 60,
+      "padding": [
+        80,
+        100
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "KBayW",
+          "name": "s4Header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "kMXsW",
+              "name": "s4Label",
+              "fill": "#C05A3C",
+              "content": "02 — LOGO",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "Gn7qe",
+              "name": "s4Title",
+              "fill": "#F5F3EF",
+              "content": "Clear Space & Usage",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 48,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "1nKqZ",
+          "name": "s4Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 60,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Yn4AJ",
+              "name": "s4ClearBox",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#2a2a2a",
+              "layout": "vertical",
+              "gap": 32,
+              "padding": 40,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "guvJw",
+                  "name": "s4ClearLabel",
+                  "fill": "#888888",
+                  "content": "MINIMUM CLEAR SPACE",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 28,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "xJ2DH",
+                  "name": "s4ClearLogo",
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#C05A3C44"
+                  },
+                  "gap": 16,
+                  "padding": 40,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XP5hS",
+                      "name": "s4CLMark",
+                      "width": 44,
+                      "height": 44,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NSkEC",
+                      "name": "s4CLName",
+                      "fill": "#F5F3EF",
+                      "content": "FRESH START",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "6bXTI",
+                      "name": "s4CLSub",
+                      "fill": "#888888",
+                      "content": "PAINT CO.",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "hkW7d",
+                  "name": "s4ClearNote",
+                  "fill": "#666666",
+                  "content": "Maintain the height of the logomark\nas minimum space on all sides.",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 28
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iPYJt",
+              "name": "s4DontBox",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 32,
+              "padding": 40,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "yVxPL",
+                  "name": "s4DontTitle",
+                  "fill": "#B54A4A",
+                  "content": "DON'T",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "L0N59",
+                  "name": "d1",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "7pyEu",
+                      "name": "d1X",
+                      "fill": "#B54A4A",
+                      "content": "✕",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FoeNn",
+                      "name": "d1Text",
+                      "fill": "#888888",
+                      "content": "Stretch or distort the logo",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Hirks",
+                  "name": "d2",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "S3DT9",
+                      "name": "d2X",
+                      "fill": "#B54A4A",
+                      "content": "✕",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SnM8X",
+                      "name": "d2Text",
+                      "fill": "#888888",
+                      "content": "Change the logo colors",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mcW84",
+                  "name": "d3",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dtShU",
+                      "name": "d3X",
+                      "fill": "#B54A4A",
+                      "content": "✕",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "haxmS",
+                      "name": "d3Text",
+                      "fill": "#888888",
+                      "content": "Add drop shadows or effects",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "b7XoD",
+                  "name": "d4",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "7pfVC",
+                      "name": "d4X",
+                      "fill": "#B54A4A",
+                      "content": "✕",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KKBUC",
+                      "name": "d4Text",
+                      "fill": "#888888",
+                      "content": "Rotate or skew the logo",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "6LW9v",
+                  "name": "d5",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hJD0p",
+                      "name": "d5X",
+                      "fill": "#B54A4A",
+                      "content": "✕",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DfQvg",
+                      "name": "d5Text",
+                      "fill": "#888888",
+                      "content": "Place on busy backgrounds",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "E5zCU",
+                  "name": "d6",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "8OeXu",
+                      "name": "d6X",
+                      "fill": "#B54A4A",
+                      "content": "✕",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "3oIbd",
+                      "name": "d6Text",
+                      "fill": "#888888",
+                      "content": "Use below minimum size (24px)",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Q3Uc9",
+      "x": 1640,
+      "y": 4720,
+      "name": "Slide 05 — Color Palette",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#F5F3EF",
+      "layout": "vertical",
+      "gap": 60,
+      "padding": [
+        80,
+        100
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "diWNj",
+          "name": "s5Header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "3B9vf",
+              "name": "s5Label",
+              "fill": "#C05A3C",
+              "content": "03 — COLOR",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "tzQcM",
+              "name": "s5Title",
+              "fill": "#1a1a1a",
+              "content": "Color Palette",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 48,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "la5tt",
+          "name": "s5Swatches",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 28,
+          "children": [
+            {
+              "type": "frame",
+              "id": "HQY64",
+              "name": "sw1",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ipQOi",
+                  "name": "sw1Color",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#1a1a1a"
+                },
+                {
+                  "type": "frame",
+                  "id": "125yx",
+                  "name": "sw1Info",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CZaDp",
+                      "name": "sw1Name",
+                      "fill": "#1a1a1a",
+                      "content": "Charcoal",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "m8LGI",
+                      "name": "sw1Hex",
+                      "fill": "#888888",
+                      "content": "#1A1A1A",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "dfDKD",
+                      "name": "sw1Role",
+                      "fill": "#555555",
+                      "content": "Primary / Backgrounds",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CCrlW",
+              "name": "sw2",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TKcG2",
+                  "name": "sw2Color",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#C05A3C"
+                },
+                {
+                  "type": "frame",
+                  "id": "ENDOR",
+                  "name": "sw2Info",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iDpgX",
+                      "name": "sw2Name",
+                      "fill": "#1a1a1a",
+                      "content": "Terracotta",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "1sGWb",
+                      "name": "sw2Hex",
+                      "fill": "#888888",
+                      "content": "#C05A3C",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "f2mCn",
+                      "name": "sw2Role",
+                      "fill": "#555555",
+                      "content": "Accent / CTA",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FILjQ",
+              "name": "sw3",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "0C61P",
+                  "name": "sw3Color",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#F5F3EF",
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#D1CCC4"
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "FFqM8",
+                  "name": "sw3Info",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xhOKy",
+                      "name": "sw3Name",
+                      "fill": "#1a1a1a",
+                      "content": "Cream",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "deRLc",
+                      "name": "sw3Hex",
+                      "fill": "#888888",
+                      "content": "#F5F3EF",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "rJVU5",
+                      "name": "sw3Role",
+                      "fill": "#555555",
+                      "content": "Page Background",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "7YnWZ",
+              "name": "sw4",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "7wwdh",
+                  "name": "sw4Color",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#E8E4DC"
+                },
+                {
+                  "type": "frame",
+                  "id": "NyGOU",
+                  "name": "sw4Info",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "8CjXl",
+                      "name": "sw4Name",
+                      "fill": "#1a1a1a",
+                      "content": "Taupe",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NSH39",
+                      "name": "sw4Hex",
+                      "fill": "#888888",
+                      "content": "#E8E4DC",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "aNHQL",
+                      "name": "sw4Role",
+                      "fill": "#555555",
+                      "content": "Cards / Surfaces",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bmfp5",
+              "name": "sw5",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "8cwW7",
+                  "name": "sw5Color",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#2a2a2a"
+                },
+                {
+                  "type": "frame",
+                  "id": "UMXst",
+                  "name": "sw5Info",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DcjJg",
+                      "name": "sw5Name",
+                      "fill": "#1a1a1a",
+                      "content": "Dark Surface",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wyKnN",
+                      "name": "sw5Hex",
+                      "fill": "#888888",
+                      "content": "#2A2A2A",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "GMHzV",
+                      "name": "sw5Role",
+                      "fill": "#555555",
+                      "content": "Elevated Dark",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Phrz8",
+      "x": 1640,
+      "y": 5900,
+      "name": "Slide 06 — Typography",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#1a1a1a",
+      "layout": "vertical",
+      "gap": 60,
+      "padding": [
+        80,
+        100
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "3ii7B",
+          "name": "s6Header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "V96T7",
+              "name": "s6Label",
+              "fill": "#C05A3C",
+              "content": "04 — TYPOGRAPHY",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "MMLHj",
+              "name": "s6Title",
+              "fill": "#F5F3EF",
+              "content": "Type System",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 48,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dHtJ8",
+          "name": "s6Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 80,
+          "children": [
+            {
+              "type": "frame",
+              "id": "CcTCU",
+              "name": "s6Left",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 40,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "HIT0F",
+                  "name": "s6PrimaryLabel",
+                  "fill": "#C05A3C",
+                  "content": "PRIMARY — HEADINGS",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 28,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "aWmK2",
+                  "name": "s6PrimaryName",
+                  "fill": "#F5F3EF",
+                  "content": "Space\nGrotesk",
+                  "lineHeight": 1,
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 96,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "Qvx3E",
+                  "name": "s6PrimaryWeights",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mYGjH",
+                      "name": "s6PW1",
+                      "fill": "#888888",
+                      "content": "Bold 700 — Titles & Headlines",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mTnzB",
+                      "name": "s6PW2",
+                      "fill": "#888888",
+                      "content": "Semibold 600 — Labels & Buttons",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "J7MXM",
+                      "name": "s6PW3",
+                      "fill": "#888888",
+                      "content": "Medium 500 — Navigation",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "y3VyY",
+              "name": "s6Divider",
+              "width": 2,
+              "height": "fill_container",
+              "fill": "#3a3a3a"
+            },
+            {
+              "type": "frame",
+              "id": "fHBxH",
+              "name": "s6Right",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 40,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "gMTcj",
+                  "name": "s6SecLabel",
+                  "fill": "#C05A3C",
+                  "content": "SECONDARY — BODY",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 28,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "Iy9ni",
+                  "name": "s6SecName",
+                  "fill": "#F5F3EF",
+                  "content": "Inter",
+                  "lineHeight": 1,
+                  "fontFamily": "Inter",
+                  "fontSize": 96
+                },
+                {
+                  "type": "frame",
+                  "id": "SO5DT",
+                  "name": "s6SecWeights",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wEpsI",
+                      "name": "s6SW1",
+                      "fill": "#888888",
+                      "content": "Regular 400 — Body & Descriptions",
+                      "fontFamily": "Inter",
+                      "fontSize": 28
+                    },
+                    {
+                      "type": "text",
+                      "id": "UxDZr",
+                      "name": "s6SW2",
+                      "fill": "#888888",
+                      "content": "Line Height: 1.6–1.7 for readability",
+                      "fontFamily": "Inter",
+                      "fontSize": 28
+                    },
+                    {
+                      "type": "text",
+                      "id": "pDtkk",
+                      "name": "s6SW3",
+                      "fill": "#888888",
+                      "content": "Used for paragraphs & metadata",
+                      "fontFamily": "Inter",
+                      "fontSize": 28
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "vvyps",
+      "x": 1640,
+      "y": 7080,
+      "name": "Slide 07 — Brand Elements",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#F5F3EF",
+      "layout": "vertical",
+      "gap": 60,
+      "padding": [
+        80,
+        100
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "uMNDF",
+          "name": "s7Header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "lX2Fv",
+              "name": "s7Label",
+              "fill": "#C05A3C",
+              "content": "05 — ELEMENTS",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "Iw6fQ",
+              "name": "s7Title",
+              "fill": "#1a1a1a",
+              "content": "Brand Elements",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 48,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "0Klqz",
+          "name": "s7Grid",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "DULRv",
+              "name": "s7E1",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "akjPD",
+                  "name": "s7E1Box",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#1a1a1a",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 32,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EIEBD",
+                      "name": "s7E1Mark",
+                      "width": 100,
+                      "height": 100,
+                      "fill": "#C05A3C"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "mCLZI",
+                  "name": "s7E1Label",
+                  "fill": "#1a1a1a",
+                  "content": "LOGOMARK",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 28,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "APucr",
+                  "name": "s7E1Desc",
+                  "fill": "#555555",
+                  "content": "Square terracotta mark,\nused as standalone icon",
+                  "lineHeight": 1.4,
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fW4xd",
+              "name": "s7E2",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TDayg",
+                  "name": "s7E2Box",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#E8E4DC",
+                  "layout": "vertical",
+                  "padding": 32,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vr1iH",
+                      "name": "s7E2Btn1",
+                      "fill": "#C05A3C",
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UW56x",
+                          "name": "s7E2BtnTxt1",
+                          "fill": "#F5F3EF",
+                          "content": "PRIMARY CTA",
+                          "fontFamily": "Space Grotesk",
+                          "fontSize": 28,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "nfMHG",
+                  "name": "s7E2Label",
+                  "fill": "#1a1a1a",
+                  "content": "BUTTONS",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 28,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "mrqFj",
+                  "name": "s7E2Desc",
+                  "fill": "#555555",
+                  "content": "Zero corner radius, uppercase\nlabels, generous padding",
+                  "lineHeight": 1.4,
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "LJ099",
+              "name": "s7E3",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "FCde3",
+                  "name": "s7E3Box",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#1a1a1a",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 40,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "dBg00",
+                      "name": "s7E3Line1",
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#3a3a3a"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "24OB5",
+                      "name": "s7E3Line2",
+                      "width": 120,
+                      "height": 3,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cVOkG",
+                      "name": "s7E3Line3",
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#3a3a3a"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "jm9iZ",
+                  "name": "s7E3Label",
+                  "fill": "#1a1a1a",
+                  "content": "DIVIDERS",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 28,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "AC0LO",
+                  "name": "s7E3Desc",
+                  "fill": "#555555",
+                  "content": "Thin rules with terracotta\naccent dividers for hierarchy",
+                  "lineHeight": 1.4,
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "YoA51",
+      "x": 1640,
+      "y": 8260,
+      "name": "Slide 08 — Business Cards",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#E8E4DC",
+      "layout": "vertical",
+      "gap": 48,
+      "padding": [
+        80,
+        100
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "ywRq5",
+          "name": "s8Header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "WYFvt",
+              "name": "s8Label",
+              "fill": "#C05A3C",
+              "content": "06 — MOCKUPS",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "CAgiS",
+              "name": "s8Title",
+              "fill": "#1a1a1a",
+              "content": "Business Cards",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 48,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "QH5pS",
+          "name": "s8Cards",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 60,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "94cIp",
+              "name": "Card Front",
+              "width": 600,
+              "height": 340,
+              "fill": "#1a1a1a",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#00000033",
+                "offset": {
+                  "x": 8,
+                  "y": 12
+                },
+                "blur": 30
+              },
+              "layout": "vertical",
+              "padding": 40,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "E1uac",
+                  "name": "s8FLogo",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HdohK",
+                      "name": "s8FMark",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Op9u9",
+                      "name": "s8FName",
+                      "fill": "#F5F3EF",
+                      "content": "FRESH START PAINT CO.",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "D3n3H",
+                  "name": "s8FBottom",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QpK1q",
+                      "name": "s8FRole",
+                      "fill": "#888888",
+                      "content": "LUXURY RESIDENTIAL & COMMERCIAL PAINTERS",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FeHHv",
+              "name": "Card Back",
+              "width": 600,
+              "height": 340,
+              "fill": "#F5F3EF",
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#00000033",
+                "offset": {
+                  "x": 8,
+                  "y": 12
+                },
+                "blur": 30
+              },
+              "layout": "vertical",
+              "padding": 40,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "h5oKQ",
+                  "name": "s8BTop",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wAbgA",
+                      "name": "s8BName",
+                      "fill": "#1a1a1a",
+                      "content": "Michael Torres",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 32,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ied2w",
+                      "name": "s8BRole2",
+                      "fill": "#555555",
+                      "content": "Lead Project Manager",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ye5ZA",
+                  "name": "s8BBottom",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mfTUv",
+                      "name": "s8BPhone",
+                      "fill": "#555555",
+                      "content": "(555) 123-4567",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "q5VEx",
+                      "name": "s8BEmail",
+                      "fill": "#555555",
+                      "content": "michael@freshstartpaintco.com",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dInnQ",
+                      "name": "s8BWeb",
+                      "fill": "#C05A3C",
+                      "content": "freshstartpaintco.com",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "65V5x",
+      "x": 1640,
+      "y": 9440,
+      "name": "Slide 09 — Vehicle Wrap",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#1a1a1a",
+      "layout": "vertical",
+      "gap": 48,
+      "padding": [
+        80,
+        100
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "PlM9q",
+          "name": "s9Header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "q73qa",
+              "name": "s9Label",
+              "fill": "#C05A3C",
+              "content": "06 — MOCKUPS",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "vepDc",
+              "name": "s9Title",
+              "fill": "#F5F3EF",
+              "content": "Vehicle Wrap",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 48,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "06KwL",
+          "name": "s9Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 48,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Gh974",
+              "name": "s9ImgFrame",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "./images/generated-1772820485699.png",
+                "mode": "fill"
+              }
+            },
+            {
+              "type": "frame",
+              "id": "TwVfO",
+              "name": "s9Info",
+              "width": 500,
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 32,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QEAGU",
+                  "name": "s9InfoTitle",
+                  "fill": "#F5F3EF",
+                  "content": "Fleet\nBranding",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 64,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "V2MKm",
+                  "name": "s9InfoDesc",
+                  "fill": "#888888",
+                  "content": "Clean, minimal vehicle branding\nreinforces professionalism on\nevery job site. The terracotta\nlogomark stands out against\nthe charcoal wrap.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "qb1qg",
+                  "name": "s9InfoSpecs",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ez9mj",
+                      "name": "s9Spec1",
+                      "fill": "#666666",
+                      "content": "Logo: 24\" minimum on doors",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HXbOz",
+                      "name": "s9Spec2",
+                      "fill": "#666666",
+                      "content": "Phone: Rear panel placement",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "viinM",
+                      "name": "s9Spec3",
+                      "fill": "#666666",
+                      "content": "URL: Lower side panel",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "WIq1q",
+      "x": 1640,
+      "y": 10620,
+      "name": "Slide 10 — Apparel",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#F5F3EF",
+      "layout": "vertical",
+      "gap": 48,
+      "padding": [
+        80,
+        100
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "zVSiz",
+          "name": "s10Header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "zNSUi",
+              "name": "s10Label",
+              "fill": "#C05A3C",
+              "content": "06 — MOCKUPS",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "B5yhu",
+              "name": "s10Title",
+              "fill": "#1a1a1a",
+              "content": "Apparel & Merchandise",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 48,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "EUkFT",
+          "name": "s10Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 40,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jjW6u",
+              "name": "s10Img1",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "./images/generated-1772820507629.png",
+                "mode": "fill"
+              }
+            },
+            {
+              "type": "frame",
+              "id": "HLHgA",
+              "name": "s10Img2",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "./images/generated-1772820515397.png",
+                "mode": "fill"
+              }
+            },
+            {
+              "type": "frame",
+              "id": "dwmas",
+              "name": "s10Img3",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "./images/generated-1772820522057.png",
+                "mode": "fill"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "6er92",
+      "x": 1640,
+      "y": 11800,
+      "name": "Slide 11 — Signage",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#1a1a1a",
+      "children": [
+        {
+          "type": "frame",
+          "id": "e4TZc",
+          "name": "s11ImgFrame",
+          "clip": true,
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1772820542822.png",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "BDZam",
+          "name": "s11Right",
+          "width": 640,
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            80,
+            60
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "siNVi",
+              "name": "s11Label",
+              "fill": "#C05A3C",
+              "content": "06 — MOCKUPS",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "i4dZQ",
+              "name": "s11Title",
+              "fill": "#F5F3EF",
+              "content": "Signage &\nStorefront",
+              "lineHeight": 1.1,
+              "fontFamily": "Space Grotesk",
+              "fontSize": 64,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "UEH5T",
+              "name": "s11Desc",
+              "fill": "#888888",
+              "content": "Exterior signage uses the\nfull wordmark at maximum\nscale. Backlit or painted\napplications in approved\ncolors only.",
+              "lineHeight": 1.6,
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "PX74P",
+              "name": "s11Specs",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vJvrD",
+                  "name": "s11Sp1",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "fWJX9",
+                      "name": "s11Sp1Dot",
+                      "width": 10,
+                      "height": 10,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "text",
+                      "id": "STIQW",
+                      "name": "s11Sp1Text",
+                      "fill": "#888888",
+                      "content": "Charcoal or cream backgrounds",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "k3nnl",
+                  "name": "s11Sp2",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "mIgb0",
+                      "name": "s11Sp2Dot",
+                      "width": 10,
+                      "height": 10,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DYpss",
+                      "name": "s11Sp2Text",
+                      "fill": "#888888",
+                      "content": "Minimum 36\" logomark height",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Dj7lk",
+                  "name": "s11Sp3",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sAEfS",
+                      "name": "s11Sp3Dot",
+                      "width": 10,
+                      "height": 10,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KIUE7",
+                      "name": "s11Sp3Text",
+                      "fill": "#888888",
+                      "content": "Backlit or painted finishes",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "zoW0A",
+      "x": 1640,
+      "y": 12980,
+      "name": "Slide 12 — Digital",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#F5F3EF",
+      "layout": "vertical",
+      "gap": 48,
+      "padding": [
+        80,
+        100
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "trDrB",
+          "name": "s12Header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "3tOMk",
+              "name": "s12Label",
+              "fill": "#C05A3C",
+              "content": "06 — MOCKUPS",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "T6d8c",
+              "name": "s12Title",
+              "fill": "#1a1a1a",
+              "content": "Digital & Social",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 48,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "JHvOE",
+          "name": "s12Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "gap": 40,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "htYRO",
+              "name": "IG Post 1",
+              "width": 380,
+              "height": 380,
+              "fill": "#1a1a1a",
+              "layout": "vertical",
+              "padding": 32,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xYw7p",
+                  "name": "s12P1Top",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "9B5ym",
+                      "name": "s12P1Mark",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RpWiN",
+                      "name": "s12P1Name",
+                      "fill": "#F5F3EF",
+                      "content": "FRESH START",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "700",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vqJ48",
+                  "name": "s12P1Bottom",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qEORG",
+                      "name": "s12P1Title",
+                      "fill": "#F5F3EF",
+                      "content": "Transform\nYour Space",
+                      "lineHeight": 1.05,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 48,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bSlRq",
+                      "name": "s12P1CTA",
+                      "fill": "#C05A3C",
+                      "content": "BOOK FREE ESTIMATE →",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 28,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DLmVj",
+              "name": "IG Post 2",
+              "metadata": {
+                "type": "unsplash",
+                "username": "spacejoy",
+                "link": "https://unsplash.com/@spacejoy",
+                "author": "Spacejoy"
+              },
+              "clip": true,
+              "width": 380,
+              "height": 380,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1631510390389-c1e4fb20ff31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MjA1Nzl8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "layout": "none",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AGj3Y",
+                  "x": 0,
+                  "y": 0,
+                  "name": "s12P2Overlay",
+                  "width": 380,
+                  "height": 380,
+                  "fill": "#1a1a1a88",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 32,
+                  "justifyContent": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sofLe",
+                      "name": "s12P2Title",
+                      "fill": "#F5F3EF",
+                      "content": "Before & After",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 36,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "liXO1",
+                      "name": "s12P2Sub",
+                      "fill": "#D1CCC4",
+                      "content": "Living Room Makeover",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Xcg5z",
+              "name": "IG Post 3",
+              "width": 380,
+              "height": 380,
+              "fill": "#C05A3C",
+              "layout": "vertical",
+              "padding": 32,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "2cR8U",
+                  "name": "s12P3Top",
+                  "fill": "#F5F3EF",
+                  "content": "500+",
+                  "lineHeight": 1,
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 120,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "YcMId",
+                  "name": "s12P3Bottom",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TRvQK",
+                      "name": "s12P3Label",
+                      "fill": "#F5F3EF",
+                      "content": "PROJECTS\nCOMPLETED",
+                      "lineHeight": 1.2,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 36,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "Cyx8a",
+                      "name": "s12P3Sub",
+                      "fill": "#F5F3EFCC",
+                      "content": "And counting...",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "zDi3I",
+      "x": 1640,
+      "y": 14160,
+      "name": "Slide 13 — Closing",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "#1a1a1a",
+      "layout": "vertical",
+      "gap": 40,
+      "padding": [
+        100,
+        200
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "WoWf0",
+          "name": "s13Mark",
+          "width": 80,
+          "height": 80,
+          "fill": "#C05A3C"
+        },
+        {
+          "type": "text",
+          "id": "UEShG",
+          "name": "s13Title",
+          "fill": "#F5F3EF",
+          "content": "Fresh Start\nPaint Co.",
+          "lineHeight": 1,
+          "textAlign": "center",
+          "fontFamily": "Space Grotesk",
+          "fontSize": 120,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "RMZeH",
+          "name": "s13Divider",
+          "width": 80,
+          "height": 3,
+          "fill": "#C05A3C"
+        },
+        {
+          "type": "text",
+          "id": "mYuXg",
+          "name": "s13Tag",
+          "fill": "#888888",
+          "content": "LUXURY RESIDENTIAL & COMMERCIAL PAINTERS",
+          "textAlign": "center",
+          "fontFamily": "Space Grotesk",
+          "fontSize": 28,
+          "fontWeight": "600",
+          "letterSpacing": 2
+        },
+        {
+          "type": "frame",
+          "id": "BF3Wx",
+          "name": "s13Contact",
+          "gap": 48,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "UwgKL",
+              "name": "s13C1",
+              "fill": "#C05A3C",
+              "content": "freshstartpaintco.com",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "zfnWW",
+              "name": "s13CDot1",
+              "width": 6,
+              "height": 6,
+              "fill": "#555555"
+            },
+            {
+              "type": "text",
+              "id": "WKxoZ",
+              "name": "s13C2",
+              "fill": "#888888",
+              "content": "(555) 123-4567",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "75V2P",
+              "name": "s13CDot2",
+              "width": 6,
+              "height": 6,
+              "fill": "#555555"
+            },
+            {
+              "type": "text",
+              "id": "a0QAe",
+              "name": "s13C3",
+              "fill": "#888888",
+              "content": "@freshstartpaintingco",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "5NtqP",
+      "x": 0,
+      "y": 15440,
+      "name": "IG 01 — Brand Hero",
+      "clip": true,
+      "width": 1080,
+      "height": 1080,
+      "fill": "#1a1a1a",
+      "layout": "vertical",
+      "padding": 60,
+      "justifyContent": "space_between",
+      "children": [
+        {
+          "type": "frame",
+          "id": "GFv2W",
+          "name": "ig1Top",
+          "gap": 14,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "pmRbB",
+              "name": "ig1Mark",
+              "width": 40,
+              "height": 40,
+              "fill": "#C05A3C"
+            },
+            {
+              "type": "frame",
+              "id": "bH3y9",
+              "name": "ig1LogoText",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "7zOJi",
+                  "name": "ig1Name",
+                  "fill": "#F5F3EF",
+                  "content": "FRESH START",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 24,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "4KtLp",
+                  "name": "ig1Sub",
+                  "fill": "#888888",
+                  "content": "PAINT CO.",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 24,
+                  "letterSpacing": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "3r5Lk",
+          "name": "ig1Mid",
+          "layout": "vertical",
+          "gap": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "GeYlt",
+              "name": "ig1Title",
+              "fill": "#F5F3EF",
+              "content": "Your Space\nDeserves A\nFresh Start.",
+              "lineHeight": 1.05,
+              "fontFamily": "Space Grotesk",
+              "fontSize": 96,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "ixXbA",
+              "name": "ig1Desc",
+              "fill": "#888888",
+              "content": "Premium painting services for\nhomes & businesses.",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 28
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gvoMX",
+          "name": "ig1Bottom",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "rpX8g",
+              "name": "ig1CTA",
+              "fill": "#C05A3C",
+              "padding": [
+                16,
+                28
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "sw2lw",
+                  "name": "ig1CTAText",
+                  "fill": "#F5F3EF",
+                  "content": "BOOK FREE ESTIMATE",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 18,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "t8Ukt",
+              "name": "ig1Handle",
+              "fill": "#555555",
+              "content": "@freshstartpaintingco",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "HZcjP",
+      "x": 1180,
+      "y": 15440,
+      "name": "IG 02 — Before & After",
+      "clip": true,
+      "width": 1080,
+      "height": 1080,
+      "fill": "#F5F3EF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "JkpGR",
+          "name": "ig2Top",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "#1a1a1a",
+          "padding": [
+            0,
+            40
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "wtUvj",
+              "name": "ig2Logo",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "izSNE",
+                  "name": "ig2LogoMark",
+                  "width": 24,
+                  "height": 24,
+                  "fill": "#C05A3C"
+                },
+                {
+                  "type": "text",
+                  "id": "N6udt",
+                  "name": "ig2LogoName",
+                  "fill": "#F5F3EF",
+                  "content": "FRESH START PAINT CO.",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 16,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "5wABf",
+              "name": "ig2Tag",
+              "fill": "#C05A3C",
+              "content": "BEFORE & AFTER",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "KeJbr",
+          "name": "ig2Images",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "frame",
+              "id": "CyUHt",
+              "name": "ig2Before",
+              "metadata": {
+                "type": "unsplash",
+                "username": "theblowup",
+                "link": "https://unsplash.com/@theblowup",
+                "author": "the blowup"
+              },
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1618215808543-6bea1fc2ee5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MjA3NzV8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "layout": "none",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "w67W0",
+                  "x": 24,
+                  "y": 24,
+                  "name": "ig2BeforeLabel",
+                  "fill": "#1a1a1a",
+                  "padding": [
+                    10,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YWpKN",
+                      "name": "ig2BeforeText",
+                      "fill": "#F5F3EF",
+                      "content": "BEFORE",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "MK1QO",
+              "name": "ig2Divider",
+              "width": 4,
+              "height": "fill_container",
+              "fill": "#F5F3EF"
+            },
+            {
+              "type": "frame",
+              "id": "xosv4",
+              "name": "ig2After",
+              "metadata": {
+                "type": "unsplash",
+                "username": "volantaroma",
+                "link": "https://unsplash.com/@volantaroma",
+                "author": "volant"
+              },
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1636736905784-5e68ed38b818?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MjA3NzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "layout": "none",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "yTqKF",
+                  "x": 24,
+                  "y": 24,
+                  "name": "ig2AfterLabel",
+                  "fill": "#C05A3C",
+                  "padding": [
+                    10,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "e3Ush",
+                      "name": "ig2AfterText",
+                      "fill": "#F5F3EF",
+                      "content": "AFTER",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "GIBdu",
+          "name": "ig2BottomBar",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "#1a1a1a",
+          "gap": 12,
+          "padding": [
+            0,
+            40
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "enLli",
+              "name": "ig2BottomText",
+              "fill": "#F5F3EF",
+              "content": "SWIPE TO SEE THE TRANSFORMATION →",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "letterSpacing": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "PfWSZ",
+      "x": 2360,
+      "y": 15440,
+      "name": "IG 03 — Interior Service",
+      "clip": true,
+      "width": 1080,
+      "height": 1080,
+      "fill": "#1a1a1a",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "mxJW5",
+          "x": 0,
+          "y": 0,
+          "name": "ig3Bg",
+          "metadata": {
+            "type": "unsplash",
+            "username": "claybanks",
+            "link": "https://unsplash.com/@claybanks",
+            "author": "Clay Banks"
+          },
+          "clip": true,
+          "width": 1080,
+          "height": 1080,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1745794621090-d856c53b0cc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MjA4MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "Xjpv4",
+          "x": 0,
+          "y": 0,
+          "name": "ig3Overlay",
+          "width": 1080,
+          "height": 1080,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#1a1a1a00",
+                "position": 0
+              },
+              {
+                "color": "#1a1a1aEE",
+                "position": 0.6
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 60,
+          "justifyContent": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "vuc2d",
+              "name": "ig3Badge",
+              "fill": "#C05A3C",
+              "padding": [
+                8,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xiUeT",
+                  "name": "ig3BadgeText",
+                  "fill": "#F5F3EF",
+                  "content": "INTERIOR PAINTING",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "cJwGF",
+              "name": "ig3Title",
+              "fill": "#F5F3EF",
+              "content": "Transform\nEvery Room.",
+              "lineHeight": 1.05,
+              "fontFamily": "Space Grotesk",
+              "fontSize": 72,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "rNXnx",
+              "name": "ig3Desc",
+              "fill": "#D1CCC4",
+              "content": "Walls, ceilings, trim, and cabinetry —\nevery surface finished with precision.",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 24
+            },
+            {
+              "type": "frame",
+              "id": "B3PD4",
+              "name": "ig3Bottom",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "S7Bvj",
+                  "name": "ig3Logo",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "oIQdT",
+                      "name": "ig3LogoMark",
+                      "width": 20,
+                      "height": 20,
+                      "fill": "#C05A3C"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qXWZK",
+                      "name": "ig3LogoName",
+                      "fill": "#888888",
+                      "content": "FRESH START PAINT CO.",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "CVmZx",
+                  "name": "ig3Arrow",
+                  "fill": "#C05A3C",
+                  "content": "LEARN MORE →",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "4WB6H",
+      "x": 0,
+      "y": 16620,
+      "name": "IG 04 — Testimonial",
+      "clip": true,
+      "width": 1080,
+      "height": 1080,
+      "fill": "#E8E4DC",
+      "layout": "vertical",
+      "padding": [
+        80,
+        60
+      ],
+      "justifyContent": "space_between",
+      "children": [
+        {
+          "type": "frame",
+          "id": "YrWU2",
+          "name": "ig4Top",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "QgNG6",
+              "name": "ig4Logo",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HoZlb",
+                  "name": "ig4Mark",
+                  "width": 28,
+                  "height": 28,
+                  "fill": "#C05A3C"
+                },
+                {
+                  "type": "text",
+                  "id": "T4Khu",
+                  "name": "ig4LogoName",
+                  "fill": "#1a1a1a",
+                  "content": "FRESH START PAINT CO.",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "PBbGo",
+              "name": "ig4Stars",
+              "fill": "#C05A3C",
+              "content": "★ ★ ★ ★ ★",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "fEbJL",
+          "name": "ig4Mid",
+          "layout": "vertical",
+          "gap": 32,
+          "children": [
+            {
+              "type": "text",
+              "id": "ydCwI",
+              "name": "ig4QuoteMark",
+              "fill": "#C05A3C",
+              "content": "\"",
+              "lineHeight": 0.5,
+              "fontFamily": "Space Grotesk",
+              "fontSize": 160,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "hgYtc",
+              "name": "ig4Quote",
+              "fill": "#1a1a1a",
+              "content": "Fresh Start transformed\nour entire home. The\nattention to detail was\nextraordinary — every\ntrim line was perfect.",
+              "lineHeight": 1.2,
+              "fontFamily": "Space Grotesk",
+              "fontSize": 44,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "xArJc",
+          "name": "ig4Bottom",
+          "layout": "vertical",
+          "gap": 8,
+          "children": [
+            {
+              "type": "frame",
+              "id": "APE2Y",
+              "name": "ig4Divider",
+              "width": 48,
+              "height": 3,
+              "fill": "#C05A3C"
+            },
+            {
+              "type": "text",
+              "id": "IMZZV",
+              "name": "ig4Author",
+              "fill": "#1a1a1a",
+              "content": "Sarah & James Mitchell",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "Bpvhm",
+              "name": "ig4Role",
+              "fill": "#888888",
+              "content": "Homeowners, Westchester",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Jqhpb",
+      "x": 1180,
+      "y": 16620,
+      "name": "IG 05 — Stats",
+      "clip": true,
+      "width": 1080,
+      "height": 1080,
+      "fill": "#C05A3C",
+      "layout": "vertical",
+      "padding": 60,
+      "justifyContent": "space_between",
+      "children": [
+        {
+          "type": "frame",
+          "id": "QNnXr",
+          "name": "ig5Top",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "9oYFS",
+              "name": "ig5Logo",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ew3Mz",
+                  "name": "ig5Mark",
+                  "width": 28,
+                  "height": 28,
+                  "fill": "#1a1a1a"
+                },
+                {
+                  "type": "text",
+                  "id": "4QOGF",
+                  "name": "ig5LogoName",
+                  "fill": "#F5F3EF",
+                  "content": "FRESH START PAINT CO.",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "C79qb",
+              "name": "ig5Tag",
+              "fill": "#F5F3EFAA",
+              "content": "BY THE NUMBERS",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "letterSpacing": 2
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "J16lD",
+          "name": "ig5Stats",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 40,
+          "children": [
+            {
+              "type": "frame",
+              "id": "UWQN1",
+              "name": "ig5S1",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "2B7Sg",
+                  "name": "ig5S1Val",
+                  "fill": "#F5F3EF",
+                  "content": "500+",
+                  "lineHeight": 1,
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 120,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "m2pRA",
+                  "name": "ig5S1Label",
+                  "fill": "#F5F3EFAA",
+                  "content": "PROJECTS COMPLETED",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "8l2Cs",
+              "name": "ig5Divider1",
+              "width": "fill_container",
+              "height": 2,
+              "fill": "#F5F3EF33"
+            },
+            {
+              "type": "frame",
+              "id": "NnWBE",
+              "name": "ig5S2",
+              "width": "fill_container",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QylW8",
+                  "name": "ig5S2A",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eXItk",
+                      "name": "ig5S2AVal",
+                      "fill": "#F5F3EF",
+                      "content": "15+",
+                      "lineHeight": 1,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 72,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "o5D5D",
+                      "name": "ig5S2ALabel",
+                      "fill": "#F5F3EFAA",
+                      "content": "YEARS",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TWUmN",
+                  "name": "ig5S2B",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "EYkHD",
+                      "name": "ig5S2BVal",
+                      "fill": "#F5F3EF",
+                      "content": "100%",
+                      "lineHeight": 1,
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 72,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "z58Vn",
+                      "name": "ig5S2BLabel",
+                      "fill": "#F5F3EFAA",
+                      "content": "SATISFACTION",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "EK9pv",
+          "name": "ig5BottomText",
+          "fill": "#F5F3EFCC",
+          "content": "And we're just getting started.",
+          "fontFamily": "Inter",
+          "fontSize": 24
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "mH9hw",
+      "x": 2360,
+      "y": 16620,
+      "name": "IG 06 — CTA",
+      "clip": true,
+      "width": 1080,
+      "height": 1080,
+      "fill": "#1a1a1a",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "gD4XA",
+          "x": 0,
+          "y": 0,
+          "name": "ig6Bg",
+          "metadata": {
+            "type": "unsplash",
+            "username": "ubeyonroad",
+            "link": "https://unsplash.com/@ubeyonroad",
+            "author": "ubeyonroad"
+          },
+          "clip": true,
+          "width": 1080,
+          "height": 1080,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1759355787286-f1c5fd456a0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzI4MjA4NTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "Ycf84",
+          "x": 0,
+          "y": 0,
+          "name": "ig6Overlay",
+          "width": 1080,
+          "height": 1080,
+          "fill": "#1a1a1aCC",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 80,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "8Uhnl",
+              "name": "ig6Mark",
+              "width": 60,
+              "height": 60,
+              "fill": "#C05A3C"
+            },
+            {
+              "type": "text",
+              "id": "fkgM4",
+              "name": "ig6Title",
+              "fill": "#F5F3EF",
+              "content": "Ready For A\nFresh Start?",
+              "lineHeight": 1.05,
+              "textAlign": "center",
+              "fontFamily": "Space Grotesk",
+              "fontSize": 80,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "BHq6F",
+              "name": "ig6Desc",
+              "fill": "#D1CCC4",
+              "content": "Get your free, no-obligation\nestimate today.",
+              "lineHeight": 1.5,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 28
+            },
+            {
+              "type": "frame",
+              "id": "KcYFQ",
+              "name": "ig6CTA",
+              "fill": "#C05A3C",
+              "padding": [
+                18,
+                40
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "uPG3d",
+                  "name": "ig6CTAText",
+                  "fill": "#F5F3EF",
+                  "content": "LINK IN BIO",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 18,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "2jjlB",
+              "name": "ig6Divider",
+              "width": 60,
+              "height": 2,
+              "fill": "#555555"
+            },
+            {
+              "type": "frame",
+              "id": "WghLs",
+              "name": "ig6Contact",
+              "layout": "vertical",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "J3ksI",
+                  "name": "ig6Phone",
+                  "fill": "#F5F3EF",
+                  "content": "(555) 123-4567",
+                  "fontFamily": "Space Grotesk",
+                  "fontSize": 22,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "6ukiU",
+                  "name": "ig6Web",
+                  "fill": "#C05A3C",
+                  "content": "freshstartpaintco.com",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

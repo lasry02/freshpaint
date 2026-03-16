@@ -1,0 +1,111 @@
+"use client";
+
+import { useState } from "react";
+
+export default function Header() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  return (
+    <header className="w-full bg-dark-bg">
+      <div className="mx-auto flex max-w-[1440px] items-center justify-between px-6 py-[16px] md:px-[56px] md:py-[20px]">
+        {/* Logo */}
+        <div className="flex items-center gap-[8px] md:gap-[12px]">
+          <div className="h-[28px] w-[28px] rounded-sm bg-primary md:h-[32px] md:w-[32px]" />
+          <span className="font-heading text-[14px] font-bold tracking-[2px] text-white-text md:text-[18px]">
+            FRESH START
+          </span>
+          <span className="hidden font-heading text-[14px] font-normal tracking-[2px] text-gray-text sm:inline md:text-[18px]">
+            PAINT CO.
+          </span>
+        </div>
+
+        {/* Desktop Nav */}
+        <nav className="hidden items-center gap-[32px] lg:flex">
+          <a
+            href="#services"
+            className="font-heading text-[12px] font-semibold tracking-[1px] text-white-text transition-colors hover:text-primary"
+          >
+            SERVICES
+          </a>
+          <a
+            href="#about"
+            className="font-heading text-[12px] font-semibold tracking-[1px] text-gray-text transition-colors hover:text-primary"
+          >
+            ABOUT
+          </a>
+          <a
+            href="#portfolio"
+            className="font-heading text-[12px] font-semibold tracking-[1px] text-gray-text transition-colors hover:text-primary"
+          >
+            PORTFOLIO
+          </a>
+          <a
+            href="#contact"
+            className="font-heading text-[12px] font-semibold tracking-[1px] text-gray-text transition-colors hover:text-primary"
+          >
+            CONTACT
+          </a>
+          <a
+            href="#quote"
+            className="bg-primary px-[20px] py-[12px] font-heading text-[11px] font-semibold tracking-[1px] text-white-text transition-colors hover:bg-primary-dark"
+          >
+            GET A QUOTE
+          </a>
+        </nav>
+
+        {/* Mobile Menu Button */}
+        <button
+          className="flex flex-col gap-[5px] lg:hidden"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle menu"
+        >
+          <span
+            className={`block h-[2px] w-[20px] bg-white-text transition-transform ${menuOpen ? "translate-y-[7px] rotate-45" : ""}`}
+          />
+          <span
+            className={`block h-[2px] w-[20px] bg-white-text transition-opacity ${menuOpen ? "opacity-0" : ""}`}
+          />
+          <span
+            className={`block h-[2px] w-[20px] bg-white-text transition-transform ${menuOpen ? "-translate-y-[7px] -rotate-45" : ""}`}
+          />
+        </button>
+      </div>
+
+      {/* Mobile Nav */}
+      {menuOpen && (
+        <nav className="flex flex-col gap-[20px] bg-dark-bg px-6 pb-[28px] md:px-[56px] lg:hidden">
+          <a
+            href="#services"
+            className="font-heading text-[14px] font-semibold tracking-[1px] text-white-text"
+          >
+            SERVICES
+          </a>
+          <a
+            href="#about"
+            className="font-heading text-[14px] font-semibold tracking-[1px] text-gray-text"
+          >
+            ABOUT
+          </a>
+          <a
+            href="#portfolio"
+            className="font-heading text-[14px] font-semibold tracking-[1px] text-gray-text"
+          >
+            PORTFOLIO
+          </a>
+          <a
+            href="#contact"
+            className="font-heading text-[14px] font-semibold tracking-[1px] text-gray-text"
+          >
+            CONTACT
+          </a>
+          <a
+            href="#quote"
+            className="inline-block bg-primary px-[20px] py-[14px] text-center font-heading text-[13px] font-semibold tracking-[1px] text-white-text"
+          >
+            GET A QUOTE
+          </a>
+        </nav>
+      )}
+    </header>
+  );
+}
